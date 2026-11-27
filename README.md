@@ -25,6 +25,13 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 on 26 November 2026 by Reuters, AP, the BBC, the USTR and the China
 Manned Space Agency.
 
+## Known issue
+
+The label on the fourth tariff bar is clipped at the bar's edge. This was
+found during verification and is left as-is in this entry. Re-running
+`main.ts` reproduces `entry.png` byte-for-byte (sha256
+`6cd37bebebb15b45be6fc0d9d763170c5c030bad95b97a9dc8283fd29421d80566`).
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
